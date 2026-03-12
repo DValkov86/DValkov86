@@ -1,8 +1,9 @@
 ## Hi there 👋
 I'm a first year student at Technical University of Sofia.
 🌱 I’m currently learning java and c.
-<p align="left">💻 Tech stack:</p>
-
+<p align="left"> ##💻 Tech stack:</p>
+## **💻 Tech Stack:**
+---
 ###
 
 <div align="left">
